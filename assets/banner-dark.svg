@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="1000" height="370" role="img" aria-labelledby="t d">
+  <title id="t">Royvil Domingo</title>
+  <desc id="d">Banner: Royvil Domingo, Building practical systems from interface to data layer. Three linked entities: interface, logic, data.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .bg { fill: #0D1117; }
+    .panel { fill: #161B22; }
+    .bd { stroke: #30363D; fill: none; }
+    .tx { fill: #E6EDF3; }
+    .mu { fill: #8B949E; }
+    .ac { fill: #3FD0C9; }
+    .am { fill: #F2B84B; }
+    .line { stroke: #3FD0C9; stroke-width: 2; }
+    .dot { fill: #30363D; }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" class="dot"/>
+    </pattern>
+  </defs>
+  <rect x="0.75" y="0.75" width="998.5" height="368.5" rx="14" class="bg"/>
+  <rect x="0.75" y="0.75" width="998.5" height="368.5" rx="14" fill="url(#grid)" opacity="0.6"/>
+  <rect x="0.75" y="0.75" width="998.5" height="368.5" rx="14" class="bd" stroke-width="1.5"/>
+
+  <circle cx="28" cy="26" r="6" class="dot"/>
+  <circle cx="48" cy="26" r="6" class="dot"/>
+  <circle cx="68" cy="26" r="6" class="ac"/>
+  <text x="96" y="31" font-size="13" class="mu">royvil-domingo / workspace</text>
+  <line x1="1" y1="52" x2="999" y2="52" class="bd" stroke-width="1.5"/>
+
+  <text x="40" y="118" font-size="44" font-weight="700" class="tx">Royvil Domingo</text>
+  <text x="40" y="152" font-size="16" class="ac">Building practical systems from interface to data layer.<tspan class="cur">_</tspan></text>
+  <text x="40" y="180" font-size="14" class="mu">BSIT student · Bulacan Agricultural State College</text>
+
+  <g>
+    <text x="660" y="100" font-size="14" class="mu">focus</text>
+    <text x="730" y="100" font-size="14" class="tx">web systems · databases</text>
+    <text x="660" y="124" font-size="14" class="mu">also</text>
+    <text x="730" y="124" font-size="14" class="tx">networking · algorithms</text>
+    <text x="660" y="148" font-size="14" class="mu">also</text>
+    <text x="730" y="148" font-size="14" class="tx">digital logic · hardware</text>
+    <text x="660" y="172" font-size="14" class="mu">mode</text>
+    <text x="730" y="172" font-size="14" class="am">learning by building</text>
+  </g>
+
+  <g>
+    <rect x="40" y="215" width="250" height="126" rx="8" class="panel"/>
+    <rect x="40" y="215" width="250" height="126" rx="8" class="bd" stroke-width="1.5"/>
+    <line x1="40" y1="249" x2="290" y2="249" class="bd" stroke-width="1.5"/>
+    <text x="56" y="237" font-size="15" font-weight="700" class="ac">interface</text>
+    <text x="274" y="237" font-size="12" text-anchor="end" class="mu">layer 1</text>
+    <text x="56" y="272" font-size="14" class="tx">&gt; Blade / Jinja templates</text>
+    <text x="56" y="297" font-size="14" class="tx">&gt; forms + dashboards</text>
+    <text x="56" y="322" font-size="14" class="tx">&gt; HTML · CSS · JS</text>
+  </g>
+  <g>
+    <rect x="375" y="215" width="250" height="126" rx="8" class="panel"/>
+    <rect x="375" y="215" width="250" height="126" rx="8" class="bd" stroke-width="1.5"/>
+    <line x1="375" y1="249" x2="625" y2="249" class="bd" stroke-width="1.5"/>
+    <text x="391" y="237" font-size="15" font-weight="700" class="ac">logic</text>
+    <text x="609" y="237" font-size="12" text-anchor="end" class="mu">layer 2</text>
+    <text x="391" y="272" font-size="14" class="tx">&gt; routes + controllers</text>
+    <text x="391" y="297" font-size="14" class="tx">&gt; validation + CSRF</text>
+    <text x="391" y="322" font-size="14" class="tx">&gt; role-based access</text>
+  </g>
+  <g>
+    <rect x="710" y="215" width="250" height="126" rx="8" class="panel"/>
+    <rect x="710" y="215" width="250" height="126" rx="8" class="bd" stroke-width="1.5"/>
+    <line x1="710" y1="249" x2="960" y2="249" class="bd" stroke-width="1.5"/>
+    <text x="726" y="237" font-size="15" font-weight="700" class="ac">data</text>
+    <text x="944" y="237" font-size="12" text-anchor="end" class="mu">layer 3</text>
+    <text x="726" y="272" font-size="14" class="tx">&gt; relational schemas</text>
+    <text x="726" y="297" font-size="14" class="tx">&gt; FK + CHECK constraints</text>
+    <text x="726" y="322" font-size="14" class="tx">&gt; SQL reports</text>
+  </g>
+  <g>
+    <line x1="290" y1="278" x2="375" y2="278" class="line" stroke-dasharray="4 4"/>
+    <circle cx="290" cy="278" r="4" class="ac"/>
+    <circle cx="375" cy="278" r="4" class="ac"/>
+    <text x="298" y="270" font-size="13" font-weight="700" class="am">1</text>
+    <text x="367" y="270" font-size="13" font-weight="700" text-anchor="end" class="am">N</text>
+  </g>
+  <g>
+    <line x1="625" y1="278" x2="710" y2="278" class="line" stroke-dasharray="4 4"/>
+    <circle cx="625" cy="278" r="4" class="ac"/>
+    <circle cx="710" cy="278" r="4" class="ac"/>
+    <text x="633" y="270" font-size="13" font-weight="700" class="am">1</text>
+    <text x="702" y="270" font-size="13" font-weight="700" text-anchor="end" class="am">N</text>
+  </g>
+</svg>
